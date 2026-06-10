@@ -1,0 +1,26 @@
+<resources>
+    <string name="app_name">ClothesApp</string>
+    <string name="brand_name">ÉLÉGANCE</string>
+    <string name="brand_subtitle">PARIS</string>
+    <string name="search_placeholder">Search for elegance...</string>
+    <string name="nav_home">Home</string>
+    <string name="nav_cart">Cart</string>
+    <string name="add_to_cart">Add to Cart</string>
+    <string name="category_all">All</string>
+    <string name="category_men">Men</string>
+    <string name="category_women">Women</string>
+    <string name="category_shoes">Shoes</string>
+    <string name="category_bags">Bags</string>
+    <string name="your_cart">Your Cart</string>
+    <string name="items">items</string>
+    <string name="order_summary">Order Summary</string>
+    <string name="subtotal">Subtotal</string>
+    <string name="shipping">Shipping</string>
+    <string name="shipping_free">FREE</string>
+    <string name="total">Total</string>
+    <string name="proceed_to_checkout">Proceed to Checkout</string>
+    <string name="secure_checkout_note">Secure Checkout &amp; Free Returns</string>
+    <string name="cd_back">Back</string>
+    <string name="cd_menu">Menu</string>
+    <string name="cd_cart">Cart</string>
+</resources>

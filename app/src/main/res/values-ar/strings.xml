@@ -1,0 +1,26 @@
+<resources>
+    <string name="app_name">ClothesApp</string>
+    <string name="brand_name">ÉLÉGANCE</string>
+    <string name="brand_subtitle">باريس</string>
+    <string name="search_placeholder">ابحث عن الأناقة...</string>
+    <string name="nav_home">الرئيسية</string>
+    <string name="nav_cart">السلة</string>
+    <string name="add_to_cart">أضف إلى السلة</string>
+    <string name="category_all">الكل</string>
+    <string name="category_men">رجال</string>
+    <string name="category_women">نساء</string>
+    <string name="category_shoes">أحذية</string>
+    <string name="category_bags">حقائب</string>
+    <string name="your_cart">سلة التسوق</string>
+    <string name="items">عناصر</string>
+    <string name="order_summary">ملخص الطلب</string>
+    <string name="subtotal">المجموع الفرعي</string>
+    <string name="shipping">الشحن</string>
+    <string name="shipping_free">مجاني</string>
+    <string name="total">الإجمالي</string>
+    <string name="proceed_to_checkout">متابعة الدفع</string>
+    <string name="secure_checkout_note">دفع آمن واسترجاع مجاني</string>
+    <string name="cd_back">رجوع</string>
+    <string name="cd_menu">القائمة</string>
+    <string name="cd_cart">السلة</string>
+</resources>
